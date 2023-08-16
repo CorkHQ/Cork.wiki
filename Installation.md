@@ -1,5 +1,9 @@
 > To use Cork, one must have a fully functional install of Wine 7.0+, Python 3.10+ and the appropriate graphics drivers!
 
+## Installing from Source
+### Requirements
+* Python 3.10+
+### Installing
 Begin the installation by cloning this repository and entering it's folder:
 ```sh
 git clone https://github.com/Bugadinho/Cork.git
@@ -11,7 +15,7 @@ After that, use `pip` to install the repository to your user:
 pip install --user .
 ```
 
-Cork should be installed and you can go to Roblox's website or open the app!
+Cork should be installed and your path, now you can go to Roblox's website or open the app!
 
 If you want to make sure it's functional, install the Player and Studio with the following command:
 ```sh
