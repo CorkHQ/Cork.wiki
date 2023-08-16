@@ -1,5 +1,5 @@
 # Installation
-### *To use Cork, one must have a fully functional install of Wine 7.0+, Python 3.10+ and the appropriate graphics drivers!*
+> To use Cork, one must have a fully functional install of Wine 7.0+, Python 3.10+ and the appropriate graphics drivers!
 
 Begin the installation by cloning this repository and entering it's folder:
 ```sh
