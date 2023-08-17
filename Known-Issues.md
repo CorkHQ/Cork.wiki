@@ -1,2 +1,2 @@
 ### Roblox Studio doesn't open places from your browser
-Trying to edit any place from your browser does succeed in opening Roblox Studio, but it ignores the place given to it, instead opening the home page, need some investigation.
+Trying to edit any place from your browser does succeed in opening Roblox Studio, but it ignores the place given to it, instead opening the home page, needs some investigation.
