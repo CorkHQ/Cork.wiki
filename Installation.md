@@ -1,4 +1,5 @@
-> To use Cork, one must have a fully functional install of Wine 7.0+, Python 3.10+ and the appropriate graphics drivers!
+# Linux
+> To use Cork on Linux, one must have a fully functional install of Wine 8.0+, Python 3.10+ and the appropriate graphics drivers!
 
 ## Installing from Source
 ### Requirements
@@ -22,3 +23,6 @@ If you want to make sure it's functional, install the Player and Studio with the
 cork install
 ```
 To alter any settings, edit the `~/.config/cork/settings.json` file, and the prefix is located in the `~/.local/share/cork/pfx` folder. Have fun tinkering!
+
+# Windows
+Coming soon!
