@@ -1,7 +1,9 @@
 # Linux
-> To use Cork on Linux, one must have a fully functional install of Wine 8.0+, Python 3.10+ and the appropriate graphics drivers!
+## Flatpak
+Coming soon!
 
 ## Installing from Source
+> To use Cork on Linux, one must have a fully functional install of Wine 8.0+, Python 3.10+ and the appropriate graphics drivers!
 ### Requirements
 * Python 3.10+
 ### Installing
