@@ -1,6 +1,18 @@
 # Linux
 ## Flatpak
-Coming soon!
+You can use [Corky](https://github.com/Bugadinho/Corky), a pre-configured Flatpak distribution of Cork which includes Proton GE, that automatically manages DXVK, ESync and FSync among other tweaks.
+
+To install, simply download the [Corky.flatpak](https://github.com/Bugadinho/Corky/releases/latest/download/Corky.flatpak) file and open it!
+
+Alernatively, you can download it from the terminal like so:
+```sh
+wget https://github.com/Bugadinho/Corky/releases/latest/download/Corky.flatpak
+```
+And install it like so:
+```sh
+flatpak install --user Corky.flatpak
+```
+
 
 ## Installing from Source
 > To use Cork on Linux, one must have a fully functional install of Wine 8.0+, Python 3.10+ and the appropriate graphics drivers!
