@@ -1,12 +1,12 @@
 # Linux
 ## Flatpak
-You can use [Corky](https://github.com/Bugadinho/Corky), a pre-configured Flatpak distribution of Cork which includes Proton GE, that automatically manages DXVK, ESync and FSync among other tweaks.
+You can use [Corky](https://github.com/CorkHQ/Corky), a pre-configured Flatpak distribution of Cork which includes Proton GE, that automatically manages DXVK, ESync and FSync among other tweaks.
 
-To install, simply download the [Corky.flatpak](https://github.com/Bugadinho/Corky/releases/latest/download/Corky.flatpak) file and open it!
+To install, simply download the [Corky.flatpak](https://github.com/CorkHQ/Corky/releases/latest/download/Corky.flatpak) file and open it!
 
 Alernatively, you can download it from the terminal like so:
 ```sh
-wget https://github.com/Bugadinho/Corky/releases/latest/download/Corky.flatpak
+wget https://github.com/CorkHQ/Corky/releases/latest/download/Corky.flatpak
 ```
 And install it like so:
 ```sh
@@ -21,7 +21,7 @@ flatpak install --user Corky.flatpak
 ### Installing
 Begin the installation by cloning this repository and entering it's folder:
 ```sh
-git clone https://github.com/Bugadinho/Cork.git
+git clone https://github.com/CorkHQ/Cork.git
 cd Cork
 ```
 
