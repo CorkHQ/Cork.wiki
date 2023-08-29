@@ -1,3 +1,6 @@
+> **⚠️ Warning**<br>
+> This wiki only applies to 1.x.x (Alcântara), documentation for the C++ version will be available elsewhere shortly.
+
 To alter settings on Cork it's as easy as editing the `~/.config/cork/settings.json` file!
 
 # Values
