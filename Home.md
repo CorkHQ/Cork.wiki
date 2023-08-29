@@ -1,3 +1,6 @@
+> **⚠️ Warning**<br>
+> This wiki only applies to 1.x.x (Alcântara), documentation for the C++ version will be available elsewhere shortly.
+
 <p align="center">
     <br/>
     <img src="https://github.com/Bugadinho/Cork/raw/master/resources/cork.svg" height="250"/>
