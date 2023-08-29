@@ -1,3 +1,6 @@
+> **⚠️ Warning**<br>
+> This wiki only applies to 1.x.x (Alcântara), documentation for the C++ version will be available elsewhere shortly.
+
 # Linux
 ## Flatpak
 You can use [Corky](https://github.com/CorkHQ/Corky), a pre-configured Flatpak distribution of Cork which includes Proton GE, that automatically manages DXVK, ESync and FSync among other tweaks.
