@@ -24,7 +24,7 @@ flatpak install --user Corky.flatpak
 ### Installing
 Begin the installation by cloning this repository and entering it's folder:
 ```sh
-git clone https://github.com/CorkHQ/Cork.git
+git clone --branch python https://github.com/CorkHQ/Cork.git
 cd Cork
 ```
 
