@@ -9,7 +9,7 @@ To install, simply download the [Corky.flatpak](https://github.com/CorkHQ/Corky/
 
 Alernatively, you can download it from the terminal like so:
 ```sh
-wget https://github.com/CorkHQ/Corky/releases/latest/download/Corky.flatpak
+wget https://github.com/CorkHQ/Corky/releases/download/1.0.2A/Corky.flatpak
 ```
 And install it like so:
 ```sh
